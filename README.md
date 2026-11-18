@@ -90,6 +90,11 @@ node examples/node/transliterate.mjs --lang tamil "vanakkam"
 Check the files with `cd files && shasum -a 256 -c ../SHA256SUMS`. The same files are on
 [Hugging Face](https://huggingface.co/udgamlabs/Lekhani).
 
+Speed on a phone, measured by Manit Roy on 4 November 2026 (realme 12 Pro 5G, Snapdragon 6 Gen 1, Android 16, Chrome
+155; one run of 54 words, each timed 5 times): it starts in 0.3 s once the files are downloaded and takes 8.3 ms a word
+at the median, and 1 word in 20 takes 20.5 ms or more; the previous runner took 45 ms and 114 ms on the same words. The
+word list differs from the ones above, so these figures are not a direct comparison with the laptop.
+
 ## Results
 
 **Aksharantar test** (AI4Bharat), one language at a time: every romanised word in the test, top-1 exact match against
