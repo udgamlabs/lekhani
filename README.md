@@ -1,8 +1,10 @@
 ![Lekhani · Udgam Labs](./assets/banner.png)
 
-**UDGAM LABS** · Transliterator · 12 languages, under 1 MB each, runs in the browser
-
 # Lekhani
+
+Type in Latin letters and get the language's own script, for twelve languages, on your own device.
+
+[Model page](https://udgamlabs.com/models/lekhani) · [Hugging Face](https://huggingface.co/udgamlabs/Lekhani) · [Try it](https://udgamlabs.com/models/lekhani#try) · [Hugging Face Space](https://huggingface.co/spaces/udgamlabs/Lekhani) · [Technical report](https://udgamlabs.com/research/lekhani) ([PDF](docs/lekhani-technical-report.pdf))
 
 Lekhani turns words typed in Latin letters into their own script: `kaise ho` becomes कैसे हो in Hindi, `vanakkam`
 becomes வணக்கம் in Tamil. It covers twelve languages: Hindi, Tamil, Marathi, Bengali, Urdu, Kannada, Telugu, Malayalam,
@@ -15,9 +17,6 @@ IndicXlit's model on its own in all twelve languages, by 4.2 to 14.8 points. Ind
 re-ranks with word lists of millions of words held in memory, is level with Lekhani or ahead in several languages.
 
 *Lekhani* (लेखनी) is Hindi for "pen".
-
-[Try it in your browser](https://huggingface.co/spaces/udgamlabs/Lekhani) · [Model card](https://huggingface.co/udgamlabs/Lekhani) · [udgamlabs.com](https://udgamlabs.com/models/lekhani) ·
-[Technical report](https://udgamlabs.com/research/lekhani) ([PDF](docs/lekhani-technical-report.pdf))
 
 | | |
 |---|---|
@@ -220,4 +219,10 @@ possible.
 
 ---
 
-**About Udgam Labs.** Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Udgam (उद्गम) is Sanskrit for origin. [udgamlabs.com](https://udgamlabs.com)
+## About Udgam Labs
+
+Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Today we build free, open and useful AI models, and we publish them with honest numbers and a plain account of where each one falls short. Udgam (उद्गम) is Sanskrit for origin.
+
+[udgamlabs.com](https://udgamlabs.com)
+
+Udgam Labs · AI research from first principles
